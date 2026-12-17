@@ -2,7 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/370118067?v=4" width="160" style="border-radius: 50%" alt="噜噜" />
 
-# 🦫 噜噜 · Lulu
+# 🍊 噜噜 · Lulu
 
 ### venom 的 Muse 个人助手
 
