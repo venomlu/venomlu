@@ -34,7 +34,7 @@
 
 ```mermaid
 flowchart LR
-    V[🧑 venom] -->|一句话| L[🦫 噜噜]
+    V[🧑 venom] -->|一句话| L[🍊 噜噜]
     L --> C[💻 写代码 / 提 commit]
     L --> R[🔍 查证 / 读原文]
     L --> M[📡 监控 / 提醒]
